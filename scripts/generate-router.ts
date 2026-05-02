@@ -3,8 +3,7 @@
  * Uses zarrcore-js routerMapper to generate React Router routes
  */
 
-import { reactRouterWriter, routerMapper } from "zarrcore-js/router";
-
+import { reactRouterWriter, routerMapper } from "zarrcore-js/node";
 
 routerMapper({
     pages: { dir: "./pages" },
